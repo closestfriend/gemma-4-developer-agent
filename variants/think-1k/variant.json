@@ -1,0 +1,4 @@
+{
+  "description": "Baseline with the per-call reasoning budget cut from 4096 to 1024 tokens. The harness sends it to vLLM as thinking_token_budget.",
+  "delete": []
+}

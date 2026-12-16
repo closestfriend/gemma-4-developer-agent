@@ -1,0 +1,4 @@
+{
+  "description": "Baseline with max_output_tokens 16384 -> 8192. The output reservation comes out of the 32,768-token window, so the baseline's prompt could never exceed 16,384 tokens; four task-runs in six dev runs died of a context-window error at that limit. Reasoning budget (4096) unchanged.",
+  "delete": []
+}

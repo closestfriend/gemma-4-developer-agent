@@ -1,0 +1,9 @@
+{
+  "description": "DIAGNOSTIC, dev only: every cap doubled (8 min, 120 tool calls, 200 turns) to measure how many capped tasks more budget converts. Exceeds the scorer's total, so it never packages a submission.",
+  "diagnostic": true,
+  "budgets": {
+    "max_time_minutes": 8,
+    "max_tool_calls": 120,
+    "max_turns": 200
+  }
+}

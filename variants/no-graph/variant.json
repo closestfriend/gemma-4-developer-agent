@@ -1,0 +1,7 @@
+{
+  "description": "Baseline with the sample's code-intelligence layer removed: no graph tools on the root agent, no graph-based analyzer sub-agent, and the one prompt sentence that sent the agent to search_similar_code now sends it to grep.",
+  "delete": [
+    "sub_agents/code_analyzer.yaml",
+    "prompts/analyzer.md"
+  ]
+}

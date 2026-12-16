@@ -1,0 +1,18 @@
+# Downloaded on demand by scripts/verify_setup.py --full (~15 MB, regenerable)
+evidence/graphs/*.json
+!evidence/graphs/.gitkeep
+
+# Never commit a submission bundle or a scored artifact by accident
+submission.zip
+*.parquet
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Optional local venv with the real harness wheels (see notebook/README.md)
+.harness-venv/
+*.whl
+
+# macOS folder metadata
+.DS_Store
